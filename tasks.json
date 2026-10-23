@@ -1,0 +1,20 @@
+[
+  {
+    "id": "64116b92-6183-4821-be97-2d37cefbad68",
+    "board_id": "95318b92-2b12-44cf-9395-aa1ee09c484d",
+    "title": "Design Homepage",
+    "description": "Create the website homepage",
+    "user_id": "c6662346-98a5-4e72-a7fb-8fa2318c9d17",
+    "creation_time": "2026-10-23T10:17:10+00:00",
+    "status": "COMPLETE"
+  },
+  {
+    "id": "aae8cf83-aa04-4140-93db-82cc57607ca3",
+    "board_id": "95318b92-2b12-44cf-9395-aa1ee09c484d",
+    "title": "Develop Login",
+    "description": "Implement login functionality",
+    "user_id": "9a4fad4b-b5dc-4b0a-bc1b-f9ded4312962",
+    "creation_time": "2026-10-23T10:17:22+00:00",
+    "status": "COMPLETE"
+  }
+]

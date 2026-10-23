@@ -1,0 +1,13 @@
+[
+  {
+    "id": "b1fc7bda-2c7d-461c-8b95-c9a1ff8c4047",
+    "name": "Development Team",
+    "description": "Team for website development",
+    "admin": "c6662346-98a5-4e72-a7fb-8fa2318c9d17",
+    "members": [
+      "c6662346-98a5-4e72-a7fb-8fa2318c9d17",
+      "9a4fad4b-b5dc-4b0a-bc1b-f9ded4312962"
+    ],
+    "creation_time": "2026-10-23T10:01:28+00:00"
+  }
+]
